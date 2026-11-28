@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RemoteCli/RemoteCli.csproj" />
+  <Project Path="RemoteCore/RemoteCore.csproj" />
+</Solution>

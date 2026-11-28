@@ -1,0 +1,11 @@
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\bin\Debug\net10.0\RemoteCore.deps.json
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\bin\Debug\net10.0\RemoteCore.dll
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\bin\Debug\net10.0\RemoteCore.pdb
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\RemoteCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\RemoteCore.AssemblyInfoInputs.cache
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\RemoteCore.AssemblyInfo.cs
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\RemoteCore.csproj.CoreCompileInputs.cache
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\RemoteCore.dll
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\refint\RemoteCore.dll
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\RemoteCore.pdb
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\ref\RemoteCore.dll
