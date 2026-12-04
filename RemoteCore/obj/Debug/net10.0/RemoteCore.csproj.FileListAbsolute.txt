@@ -9,3 +9,4 @@ C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\RemoteCore.dll
 C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\refint\RemoteCore.dll
 C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\RemoteCore.pdb
 C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\ref\RemoteCore.dll
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCore\obj\Debug\net10.0\RemoteCore.sourcelink.json

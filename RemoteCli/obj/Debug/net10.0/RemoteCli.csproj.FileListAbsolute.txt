@@ -16,3 +16,4 @@ C:\Users\Alon\dev\C#\RemoteControl\RemoteCli\obj\Debug\net10.0\refint\RemoteCli.
 C:\Users\Alon\dev\C#\RemoteControl\RemoteCli\obj\Debug\net10.0\RemoteCli.pdb
 C:\Users\Alon\dev\C#\RemoteControl\RemoteCli\obj\Debug\net10.0\RemoteCli.genruntimeconfig.cache
 C:\Users\Alon\dev\C#\RemoteControl\RemoteCli\obj\Debug\net10.0\ref\RemoteCli.dll
+C:\Users\Alon\dev\C#\RemoteControl\RemoteCli\obj\Debug\net10.0\RemoteCli.sourcelink.json
